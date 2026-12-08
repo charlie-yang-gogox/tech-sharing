@@ -152,6 +152,26 @@
       The script replaces this list's innerHTML only when it actually runs.
     -->
     <div class="sessions">
+      <a class="card" href="2026-11-graph-to-on-duty/">
+        <div class="card-date">2026-11-01</div>
+        <div class="card-title">
+          <span class="zh">從 Graph 到值班</span>
+          <span class="en">From Graph to On-Duty</span>
+        </div>
+        <div class="card-desc">
+          <span class="zh">第六場：這三季從各 repo 自帶 skill 走到無人值班 —— 六個階段、對照 9 月報告的數字、一個月的值班成績單，以及帶得走的 tips。</span>
+          <span class="en">Sixth session: three quarters from per-repo skills to an unattended on-duty runner — six phases, the numbers against the September report, a month's on-duty report card, and tips to take home.</span>
+        </div>
+        <div class="card-meta">
+          <span class="badge">22 slides</span>
+          <span class="badge part"><span class="zh">第 6 場 · 籌備中</span><span class="en">Part 6 · in progress</span></span>
+        </div>
+        <div class="card-go">
+          <span class="zh">開啟投影片 →</span>
+          <span class="en">Open deck →</span>
+        </div>
+      </a>
+
       <a class="card" href="2026-09-workflow-and-tips/">
         <div class="card-date">2026-09-10</div>
         <div class="card-title">
@@ -265,6 +285,13 @@
       // Required: slug, date, title{zh,en}, desc{zh,en}. Optional fields
       // (slides, video, part) render only when present.
       var SESSIONS = [
+        // 22 slides + Q&A. The DATE is a placeholder — the hero still wears a
+        // DATE TBD badge; update both (and drop 籌備中) once the slot is booked.
+        { slug: "2026-11-graph-to-on-duty", date: "2026-11-01",
+          title: { zh: "從 Graph 到值班", en: "From Graph to On-Duty" },
+          desc: { zh: "第六場：這三季從各 repo 自帶 skill 走到無人值班 —— 六個階段、對照 9 月報告的數字、一個月的值班成績單，以及帶得走的 tips。", en: "Sixth session: three quarters from per-repo skills to an unattended on-duty runner — six phases, the numbers against the September report, a month's on-duty report card, and tips to take home." },
+          slides: 22,
+          part: { zh: "第 6 場 · 籌備中", en: "Part 6 · in progress" } },
         // Title and date are settled (2026-09-10, booked 2026-09-09), all
         // four chapters are written and the speaker called the deck final, so
         // the part badge is a plain `第 4 場`; `slides` is 20. Mirror every
